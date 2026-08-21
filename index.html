@@ -1,0 +1,153 @@
+Losing you made me realize how much you truly meant to me.
+          I know we had our problems, and I know things between us
+          aren’t simple.
+        </p>
+
+        <button class="next" onclick="nextPage()">
+          Continue
+        </button>
+      </div>
+    </section>
+
+    <!-- PAGE 3 -->
+    <section class="page">
+      <div class="card">
+        <h2>What I Still Feel</h2>
+
+        <p>
+          I still care about you.
+          I still think about the memories we shared,
+          the little things, the conversations,
+          and the moments that once made us happy.
+        </p>
+
+        <button class="next" onclick="nextPage()">
+          Continue ❤️
+        </button>
+      </div>
+    </section>
+
+    <!-- PAGE 4 -->
+    <section class="page">
+      <div class="card">
+        <h2>What I Want</h2>
+
+        <p>
+          I’m not asking you to forget the past or pretend
+          that nothing happened.
+        </p>
+
+        <p>
+          I just wish we could have one more honest conversation
+          and see if there’s still something worth fighting for.
+        </p>
+
+        <button class="next" onclick="nextPage()">
+          One More ❤️
+        </button>
+      </div>
+    </section>
+
+    <!-- PAGE 5 -->
+    <section class="page">
+      <div class="card">
+        <h2>One More Chance?</h2>
+
+        <p>
+          If you’re willing, I’d like to try again —
+          slowly, honestly, and with a better understanding
+          of each other.
+        </p>
+
+        <p>
+          I don't want to force anything.
+          I just want to know if there is still a chance for us.
+        </p>
+
+        <button class="next" onclick="nextPage()">
+          There's One Question...
+        </button>
+      </div>
+    </section>
+
+    <!-- PAGE 6 -->
+    <section class="page">
+      <div class="card">
+        <div class="heart">🥺</div>
+
+        <h2>Would you give us<br>one more chance?</h2>
+
+        <p>
+          Whatever your answer is,
+          I will respect it.
+        </p>
+
+        <button class="yes" onclick="sayYes()">
+          YES ❤️
+        </button>
+
+        <button class="time" onclick="needTime()">
+          I NEED TIME 🤍
+        </button>
+
+        <div id="result" class="result"></div>
+      </div>
+    </section>
+
+    <!-- PAGE 7 -->
+    <section class="page">
+      <div class="card">
+        <div class="heart">❤️</div>
+
+        <h2>Maybe...</h2>
+
+        <p>
+          Maybe this is where our story gets another chapter.
+        </p>
+
+        <p>
+          Thank you for giving us another chance.
+          This time, I want to do things better.
+        </p>
+
+        <div class="signature">
+          — Ariel
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    let currentPage = 0;
+    const pages = document.querySelectorAll(".page");
+
+    function nextPage() {
+      pages[currentPage].classList.remove("active");
+      currentPage++;
+
+      if (currentPage >= pages.length) {
+        currentPage = pages.length - 1;
+      }
+
+      pages[currentPage].classList.add("active");
+      window.scrollTo(0, 0);
+    }
+
+    function sayYes() {
+      pages[currentPage].classList.remove("active");
+      currentPage = 6;
+      pages[currentPage].classList.add("active");
+      window.scrollTo(0, 0);
+    }
+
+    function needTime() {
+      document.getElementById("result").style.display = "block";
+      document.getElementById("result").innerHTML =
+        "Take all the time you need. 🤍<br><br>" +
+        "I’ll respect your decision. I just wanted you to know how I truly feel.";
+    }
+  </script>
+
+</body>
+</html>
